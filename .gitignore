@@ -1,0 +1,9 @@
+django_my_site/
+venv/
+env/
+**/__pycache__/
+*py[cod]
+db.sqlite3
+.DS_Store
+staticfiles/
+media/
